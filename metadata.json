@@ -1,0 +1,6 @@
+{
+  "name": "Crystal Node | العقد البلوري",
+  "description": "Tamper-evident deterministic flight recorder and forensic replay engine for critical embedded systems and microcontrollers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
